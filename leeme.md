@@ -1,5 +1,7 @@
 ## Christian Garcia Jimenez 
 ## Nc = 0068
+# Imagen 
+![alt text](image-5.png)
 
 Aquí tienes 60 diccionarios de ejercicios prácticos de Aprendizaje Semisupervisado numerados del 1 al 60, diseñados para funcionar directamente con SelfTrainingClassifier o LabelSpreading de scikit-learn.
 
