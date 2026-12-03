@@ -1,0 +1,13 @@
+Proceso_ID,Archivos_Modificados_Min,Entropia_Escritura,Etiqueta
+PID-001,3,3.2,0
+PID-002,5,3.5,0
+PID-003,420,7.9,1
+PID-004,500,8.0,1
+PID-005,2,3.1,-1
+PID-006,4,3.4,-1
+PID-007,6,3.6,-1
+PID-008,3,3.3,-1
+PID-009,450,7.8,-1
+PID-010,520,8.0,-1
+PID-011,390,7.7,-1
+PID-012,480,7.9,-1
